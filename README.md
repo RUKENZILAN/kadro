@@ -1,6 +1,9 @@
 # Kadro
 
 **Boş koltuğu olan projeyle, o koltuğa uyan üyeyi buluşturan takım eşleştirme platformu.**
+Kadro, öğrenci toplulukları ve kulüpler için bir proje ve takım eşleştirme platformudur. Üyeler Python, donanım, tasarım ve sunum yeteneklerini girer; sistem onlara uyum puanıyla sıralanmış açık projeleri gösterir. Her proje bir "koltuk şeridi" olarak görünür: dolu koltuklar renkli, boş koltuklar kesik çizgili. Proje sahipleri boş koltuğa uyan üyeleri davet eder, koordinatör ise ekipsiz kalan yeni üyeleri görüp onlara tek tıkla proje önerir.
+
+Derleme ya da npm install gerekmez: Node.js 22.13+ yeterlidir. Hesap silme, veri indirme ve aydınlatma metni taslağı ile KVKK'ya uygun işletime hazırlanmıştır.
 
 Kadro'da her proje bir koltuk şeridi olarak görünür: dolu koltuklar renkli, boş koltuklar kesik çizgilidir. Üye yeteneklerini (Python, donanım, tasarım, sunum) girer, kendine uyan koltukları uyum puanıyla sıralı görür ve tek tıkla başvurur. Proje sahibi de boş koltuğuna uyan üyeleri görüp davet edebilir.
 

@@ -1,0 +1,13 @@
+{
+  "name": "kadro",
+  "version": "1.0.0",
+  "description": "Proje ve takım eşleştirme platformu",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node seed.js && node server.js",
+    "koordinator": "node coordinator.js",
+    "test": "node --test"
+  }
+}
